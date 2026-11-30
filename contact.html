@@ -70,12 +70,17 @@
             { input: document.getElementById('contact-message'), error: document.getElementById('message-error'), message: 'Please enter a message.' }
         ];
         function validate(field) {
-            const valid = field.input.validity.valid;
+            const valid = field.input.value.trim() !== '' && field.input.validity.valid;
             field.error.textContent = valid ? '' : field.message;
             field.input.setAttribute('aria-invalid', String(!valid));
             return valid;
         }
-        fields.forEach(field => field.input.addEventListener('input', () => validate(field)));
+        fields.forEach(field => field.input.addEventListener('input', () => {
+            if (field.input.getAttribute('aria-invalid') === 'true') validate(field);
+            if (fields.every(item => item.input.getAttribute('aria-invalid') !== 'true')) {
+                document.getElementById('form-status').textContent = '';
+            }
+        }));
         form.addEventListener('submit', function (event) {
             event.preventDefault();
             const results = fields.map(validate);

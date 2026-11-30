@@ -1,4 +1,4 @@
-# IT Portfolio — Milestone 2
+# IT Portfolio — Milestone 3
 
 Live site: https://mmckinney-cpu.github.io/my-portfolio/
 
@@ -33,3 +33,11 @@ The form validates required fields and email format, then opens a draft in the v
 - [ ] Verify email-draft behavior on a device with a configured email application.
 
 **Note:** These code changes were reviewed and committed, but a completed WAVE scan and contrast audit have not yet been independently verified. Do not claim zero WAVE errors until those checks pass.
+
+## Milestone 3 JavaScript interactions
+
+- Home: a native button uses `querySelector` and `addEventListener` to hide or show featured projects without reloading; `aria-expanded` tracks the state.
+- Contact: required fields reject empty or whitespace-only input, inline live errors identify invalid fields, and errors clear when corrected. Focus moves to the first invalid field on submission.
+- Bonus: a native button fetches live public GitHub profile data, checks HTTP status, and announces loading, results or errors through a status region.
+- Keyboard testing: Tab to each button and activate with Enter or Space; submit the empty contact form, correct each field, and verify errors clear. Test the API with the network disabled as well as enabled.
+- Browser and live deployment tests remain pending.

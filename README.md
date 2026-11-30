@@ -41,3 +41,12 @@ The form validates required fields and email format, then opens a draft in the v
 - Bonus: a native button fetches live public GitHub profile data, checks HTTP status, and announces loading, results or errors through a status region.
 - Keyboard testing: Tab to each button and activate with Enter or Space; submit the empty contact form, correct each field, and verify errors clear. Test the API with the network disabled as well as enabled.
 - Browser and live deployment tests remain pending.
+
+## JavaScript interactive practice
+
+Demo: https://mmckinney-cpu.github.io/my-portfolio/interactivity.html
+
+- Greeting button updates visible text using a click event listener.
+- Text input changes preview text and CSS class in real time.
+- Skills list uses createElement and appendChild to add items; each item has a remove button.
+- Separate interactivity.js file, native keyboard controls, and status messages. Browser console and deployment verification pending.

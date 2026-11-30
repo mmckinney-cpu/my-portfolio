@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JavaScript Interactive Demo | IT Portfolio</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+.demo-panel { margin-block: 24px; }
+.demo-panel label { display: block; margin-bottom: 8px; }
+.demo-panel input { max-width: 100%; }
+#preview { padding: 16px; border: 2px solid #234e52; border-radius: 8px; overflow-wrap: anywhere; }
+#preview.active { background: #234e52; color: white; }
+#skills-list li { margin-block: 8px; overflow-wrap: anywhere; }
+#skills-list button { margin-inline-start: 8px; }
+</style>
+<script src="interactivity.js" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header"><div class="header-container"><span class="brand">IT Portfolio</span><nav aria-label="Main navigation"><a href="index.html">Home</a><a href="projects.html">Projects</a><a href="about.html">About</a><a href="contact.html">Contact</a><a href="interactivity.html" aria-current="page">JavaScript Demo</a></nav></div></header>
+<main id="main-content">
+<section class="page-intro"><h1>JavaScript Interactive Demo</h1><p>Explore three ways JavaScript can update a web page without reloading it.</p></section>
+<section class="content demo-panel">
+<h2>1. Change content</h2>
+<p id="greeting" role="status">Welcome to my portfolio!</p>
+<button type="button" class="button" id="greeting-button">Change greeting</button>
+</section>
+<section class="content demo-panel">
+<h2>2. Change styles as you type</h2>
+<label for="preview-input">Enter text to change the preview color</label>
+<input id="preview-input" type="text" maxlength="100">
+<p id="preview">Your text will appear here.</p>
+</section>
+<section class="content demo-panel">
+<h2>3. Build a skills list</h2>
+<form id="skills-form">
+<label for="skill-input">New skill</label>
+<input id="skill-input" type="text" required maxlength="80" aria-describedby="skills-status">
+<button type="submit" class="button">Add skill</button>
+</form>
+<ul id="skills-list"></ul>
+<p id="skills-status" role="status"></p>
+<noscript><p>Enable JavaScript to use these interactive examples.</p></noscript>
+</section>
+</main>
+<footer><p>JavaScript fundamentals practice</p></footer>
+</body>
+</html>

@@ -253,3 +253,7 @@ footer p { margin: 0; }
 fieldset { border: 2px solid var(--border); border-radius: 8px; padding: var(--space-2); margin: 0 0 var(--space-3); }
 .radio-choice { display: flex; align-items: center; gap: 8px; margin: 8px 0; }
 button.button { font: inherit; cursor: pointer; }
+
+/* Milestone 3: ensure hidden elements stay hidden even in grid layouts. */
+[hidden] { display: none !important; }
+#project-toggle, #load-profile { margin-bottom: 16px; }
